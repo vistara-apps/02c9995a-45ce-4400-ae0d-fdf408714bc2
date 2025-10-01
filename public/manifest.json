@@ -1,0 +1,14 @@
+{
+  "name": "StallSnap",
+  "description": "StallSnap is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://02c9995a-45ce-4400-ae0d-fdf408714bc2.vercel.app",
+  "properties": {
+    "app": {
+      "name": "StallSnap",
+      "description": "StallSnap is a Base Mini App built with Zara.",
+      "url": "https://02c9995a-45ce-4400-ae0d-fdf408714bc2.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
