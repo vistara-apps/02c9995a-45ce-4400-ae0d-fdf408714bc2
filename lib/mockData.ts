@@ -1,0 +1,97 @@
+import { Product, Event, EventInventory } from './types';
+
+export const mockProducts: Product[] = [
+  {
+    id: '1',
+    vendorId: 'vendor1',
+    name: 'Honey Jar',
+    barcode: '123456789',
+    basePrice: 12.99,
+    category: 'Food',
+    sortOrder: 1,
+    createdAt: new Date(),
+  },
+  {
+    id: '2',
+    vendorId: 'vendor1',
+    name: 'Sourdough Bread',
+    barcode: '987654321',
+    basePrice: 8.50,
+    category: 'Food',
+    sortOrder: 2,
+    createdAt: new Date(),
+  },
+  {
+    id: '3',
+    vendorId: 'vendor1',
+    name: 'Handmade Soap',
+    barcode: '456789123',
+    basePrice: 6.00,
+    category: 'Craft',
+    sortOrder: 3,
+    createdAt: new Date(),
+  },
+  {
+    id: '4',
+    vendorId: 'vendor1',
+    name: 'Cold Brew Coffee',
+    barcode: '321654987',
+    basePrice: 5.00,
+    category: 'Beverage',
+    sortOrder: 4,
+    createdAt: new Date(),
+  },
+];
+
+export const mockEvent: Event = {
+  id: 'event1',
+  vendorId: 'vendor1',
+  name: 'Saturday Farmers Market',
+  venueName: 'Downtown Plaza',
+  venueType: 'market',
+  eventDate: new Date(),
+  startTime: '08:00',
+  endTime: '14:00',
+  weatherCondition: 'Sunny, 75°F',
+  status: 'active',
+  createdAt: new Date(),
+};
+
+export const mockInventory: EventInventory[] = [
+  {
+    id: 'inv1',
+    eventId: 'event1',
+    productId: '1',
+    startingStock: 20,
+    currentStock: 13,
+    lowStockThreshold: 5,
+    alertSent: false,
+  },
+  {
+    id: 'inv2',
+    eventId: 'event1',
+    productId: '2',
+    startingStock: 15,
+    currentStock: 8,
+    lowStockThreshold: 3,
+    alertSent: false,
+  },
+  {
+    id: 'inv3',
+    eventId: 'event1',
+    productId: '3',
+    startingStock: 30,
+    currentStock: 22,
+    lowStockThreshold: 10,
+    alertSent: false,
+  },
+  {
+    id: 'inv4',
+    eventId: 'event1',
+    productId: '4',
+    startingStock: 25,
+    currentStock: 2,
+    lowStockThreshold: 5,
+    alertSent: true,
+  },
+];
